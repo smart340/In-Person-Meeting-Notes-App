@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Meeting Notes",
+    "slug": "meeting-notes-app",
+    "version": "1.0.0",
+    "scheme": "meeting-notes",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1a1a2e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.meetingnotes.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "package": "com.meetingnotes.app"
+    },
+    "plugins": [
+      "./plugins/withBackgroundAudio.js",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2b882d6b-0981-46e9-b335-2d82b0207797"
+      }
+    },
+    "owner": "michaelibea9"
+  }
+}
